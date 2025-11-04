@@ -1,0 +1,95 @@
+/* feedback.css */
+
+/* Global styles for the page */
+
+h1 {
+    margin-top: 30px;
+    font-size: 36px;
+    color: #444;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 28px;
+    color: #555;
+}
+
+/* Styles specific to the feedback container */
+.feedback-container {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    opacity: 0; /* Initially hidden */
+    animation: fadeIn 1s ease-out forwards; /* Animation for fade-in */
+}
+
+/* Form controls */
+.form-control {
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+    .form-control:focus {
+        border-color: #ff7b00;
+        outline: none;
+    }
+
+/* Button styles */
+/* Normal button styling */
+.btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    background-color: #A9A9A9; /* Dark gray color for normal state */
+    color: white;
+}
+
+    /* Hover effect (color change to darker gray) */
+    .btn:hover {
+        background-color: #505050; /* Darker gray on hover */
+        color: white;
+    }
+
+    /* Pressed effect (scale down button) */
+    .btn:active {
+        transform: scale(0.95); /* Scale down the button slightly when pressed */
+        background-color: black;
+        color: white;
+    }
+
+
+
+/* Google map iframe styling */
+iframe {
+    border-radius: 8px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsive adjustments for small screens */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col-md-5, .col-md-6 {
+        margin-bottom: 20px;
+    }
+}

@@ -1,0 +1,58 @@
+﻿@model List<Product>
+
+@foreach (var pro in Model)
+{
+    <div class="swiper-slide">
+        <div class="banner-item image-zoom-effect" style="position: relative;">
+            <div class="image-holder" style="position: relative;">
+                <a href="@Url.Action("productDetails", "Customer", new { id = pro.product_id })">
+                    <img src="@("~/product_images/" + pro.product_image)"
+                         alt="product"
+                         class="img-fluid"
+                         asp-append-version="true"
+                         style="height: 500px; width: 400px; object-fit: cover; border-radius: 15px;">
+                </a>
+                
+
+                
+            </div>
+            <div class="banner-content py-4">
+                <h5 class="element-title text-uppercase">
+                    <a href="@Url.Action("productDetails", "Customer", new { id = pro.product_id })"
+                       class="item-anchor">@pro.product_name</a>
+                </h5>
+                <div style="display: flex; gap: 10px; align-items: center; margin-top: 10px;">
+                    <div class="btn-left">
+                        <a href="@Url.Action("productDetails", "Customer", new { id = pro.product_id })"
+                           class="btn-link fs-6 text-uppercase item-anchor text-decoration-none"
+                           style="color: #007bff; text-transform: uppercase; font-size: 0.875rem; text-decoration: none;">
+                            @pro.Category.category_name
+                        </a>
+                    </div>
+                    <div class="btn-left">
+                        <a href="@Url.Action("productDetails", "Customer", new { id = pro.product_id })"
+                           class="btn-link fs-6 text-uppercase item-anchor text-decoration-none"
+                           style="color: #007bff; text-transform: uppercase; font-size: 0.875rem; text-decoration: none;">
+                            $@pro.product_price
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+        <!-- Hover Effect -->
+        <script>
+            document.querySelectorAll('.banner-item').forEach(function (item) {
+                const wishlist = item.querySelector('.btn-icon.btn-wishlist');
+                item.addEventListener('mouseover', function () {
+                    wishlist.style.display = 'block';
+                });
+                item.addEventListener('mouseout', function () {
+                    wishlist.style.display = 'none';
+                });
+            });
+        </script>
+    </div>
+}

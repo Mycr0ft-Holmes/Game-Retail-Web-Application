@@ -1,0 +1,705 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\GAMETRIBE.bundle.scp.css",
+      "PackagePath": "staticwebassets\\GAMETRIBE.fkxrvazgkl.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\admin_image\\gameimg.jpg",
+      "PackagePath": "staticwebassets\\admin_image\\gameimg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\admin_image\\profile-icon.png",
+      "PackagePath": "staticwebassets\\admin_image\\profile-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\css\\customerloginstyle.css",
+      "PackagePath": "staticwebassets\\css\\customerloginstyle.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\css\\customerregistrationstyle.css",
+      "PackagePath": "staticwebassets\\css\\customerregistrationstyle.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\css\\feedback.css",
+      "PackagePath": "staticwebassets\\css\\feedback.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\css\\loginstyle.css",
+      "PackagePath": "staticwebassets\\css\\loginstyle.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\css\\styles.css",
+      "PackagePath": "staticwebassets\\css\\styles.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\customer_images\\453090706_2626964014156855_6095815941093954240_n.jpg",
+      "PackagePath": "staticwebassets\\customer_images\\453090706_2626964014156855_6095815941093954240_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\customer_images\\461214442_496652033255821_3142762326455570201_n.jpg",
+      "PackagePath": "staticwebassets\\customer_images\\461214442_496652033255821_3142762326455570201_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\customer_images\\462570998_935423991828511_2456193752103804574_n.jpg",
+      "PackagePath": "staticwebassets\\customer_images\\462570998_935423991828511_2456193752103804574_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\customer_images\\johncena.jpeg",
+      "PackagePath": "staticwebassets\\customer_images\\johncena.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\images\\gameimg.jpg",
+      "PackagePath": "staticwebassets\\images\\gameimg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\images\\profile-icon.png",
+      "PackagePath": "staticwebassets\\images\\profile-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\js\\scripts.js",
+      "PackagePath": "staticwebassets\\js\\scripts.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\50542067131_762c2f45e2_o.png",
+      "PackagePath": "staticwebassets\\product_images\\50542067131_762c2f45e2_o.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\8b99u1ffcpuc1.jpeg",
+      "PackagePath": "staticwebassets\\product_images\\8b99u1ffcpuc1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\Devil_May_Cry_5.jpg",
+      "PackagePath": "staticwebassets\\product_images\\Devil_May_Cry_5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\FF_XV_cover_art.jpg",
+      "PackagePath": "staticwebassets\\product_images\\FF_XV_cover_art.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\Need_for_Speed_Unbound.png",
+      "PackagePath": "staticwebassets\\product_images\\Need_for_Speed_Unbound.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\gameimg.jpg",
+      "PackagePath": "staticwebassets\\product_images\\gameimg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\images (1).jpg",
+      "PackagePath": "staticwebassets\\product_images\\images (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\images.jpg",
+      "PackagePath": "staticwebassets\\product_images\\images.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\johncena.jpeg",
+      "PackagePath": "staticwebassets\\product_images\\johncena.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\product_images\\profile-icon.png",
+      "PackagePath": "staticwebassets\\product_images\\profile-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\css\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\website\\css\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\css\\normalize.css",
+      "PackagePath": "staticwebassets\\website\\css\\normalize.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\css\\swiper-bundle.min.css",
+      "PackagePath": "staticwebassets\\website\\css\\swiper-bundle.min.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\css\\vendor.css",
+      "PackagePath": "staticwebassets\\website\\css\\vendor.css"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\arct-icon.png",
+      "PackagePath": "staticwebassets\\website\\images\\arct-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\banner-image-1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\banner-image-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\banner-image-2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\banner-image-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\banner-image-3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\banner-image-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\banner-image-4.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\banner-image-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\banner-image-5.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\banner-image-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\banner-image-6.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\banner-image-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\bg-newsletter.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\bg-newsletter.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-item1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-item1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-item2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-item2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-item3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-item3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-large-item1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-large-item1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-large-item2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-large-item2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-large-item3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-large-item3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-sm-item.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-sm-item.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-sm-item2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-sm-item2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\cat-sm-item3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\cat-sm-item3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\collection-banner.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\collection-banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\dhl-logo.png",
+      "PackagePath": "staticwebassets\\website\\images\\dhl-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\insta-item1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\insta-item1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\insta-item2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\insta-item2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\insta-item3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\insta-item3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\insta-item4.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\insta-item4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\insta-item5.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\insta-item5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\insta-item6.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\insta-item6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\light-logo.png",
+      "PackagePath": "staticwebassets\\website\\images\\light-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\logo.svg",
+      "PackagePath": "staticwebassets\\website\\images\\logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\logo1.png",
+      "PackagePath": "staticwebassets\\website\\images\\logo1.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\logo2.png",
+      "PackagePath": "staticwebassets\\website\\images\\logo2.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\logo3.png",
+      "PackagePath": "staticwebassets\\website\\images\\logo3.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\logo4.png",
+      "PackagePath": "staticwebassets\\website\\images\\logo4.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\logo5.png",
+      "PackagePath": "staticwebassets\\website\\images\\logo5.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\main-logo.png",
+      "PackagePath": "staticwebassets\\website\\images\\main-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\master-card.png",
+      "PackagePath": "staticwebassets\\website\\images\\master-card.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\newsletter-image.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\newsletter-image.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\pattern-bg.png",
+      "PackagePath": "staticwebassets\\website\\images\\pattern-bg.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\paypal-card.png",
+      "PackagePath": "staticwebassets\\website\\images\\paypal-card.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image4.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image5.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image6.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image7.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image8.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-image9.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-image9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-large-image1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-large-image1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-large-image2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-large-image2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-large-image3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-large-image3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-large-image4.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-large-image4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-small-image1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-small-image1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-small-image2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-small-image2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\post-small-image3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\post-small-image3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-10.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-4.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-5.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-6.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-7.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-8.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\product-item-9.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\product-item-9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\single-image-2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\single-image-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\text-pattern.png",
+      "PackagePath": "staticwebassets\\website\\images\\text-pattern.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\video-image-2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\video-image-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\video-image.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\video-image.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\visa-card.png",
+      "PackagePath": "staticwebassets\\website\\images\\visa-card.png"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\wishlist-item1.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\wishlist-item1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\wishlist-item2.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\wishlist-item2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\images\\wishlist-item3.jpg",
+      "PackagePath": "staticwebassets\\website\\images\\wishlist-item3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\index.html",
+      "PackagePath": "staticwebassets\\website\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\js\\SmoothScroll.js",
+      "PackagePath": "staticwebassets\\website\\js\\SmoothScroll.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\js\\jquery.min.js",
+      "PackagePath": "staticwebassets\\website\\js\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\js\\modernizr.js",
+      "PackagePath": "staticwebassets\\website\\js\\modernizr.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\js\\plugins.js",
+      "PackagePath": "staticwebassets\\website\\js\\plugins.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\js\\script.min.js",
+      "PackagePath": "staticwebassets\\website\\js\\script.min.js"
+    },
+    {
+      "Id": "C:\\Users\\sangi\\source\\repos\\GAMETRIBE\\GAMETRIBE\\wwwroot\\website\\style.css",
+      "PackagePath": "staticwebassets\\website\\style.css"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.GAMETRIBE.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.GAMETRIBE.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.GAMETRIBE.props",
+      "PackagePath": "build\\GAMETRIBE.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.GAMETRIBE.props",
+      "PackagePath": "buildMultiTargeting\\GAMETRIBE.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.GAMETRIBE.props",
+      "PackagePath": "buildTransitive\\GAMETRIBE.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

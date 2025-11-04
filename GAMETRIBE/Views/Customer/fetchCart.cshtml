@@ -1,0 +1,57 @@
+﻿
+@{
+    ViewData["Title"] = "fetchCart";
+    Layout = "~/Views/Shared/_customerLayout.cshtml";
+}
+
+@model List<Cart>
+
+<div class="container mt-3">
+
+    <h2>Your Cart</h2>
+    <div class="col-md-12">
+
+        <table class="table table-bordered table-striped text-center">
+            <thead>
+                <tr>
+                    <th>Cart Id</th>
+                    <th>Product Name</th>
+                    <th>Product Quantity</th>
+                    <th>Product Price</th>
+                    <th>Option</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var cart in Model)
+                {
+                    <tr>
+                        <td>@cart.cart_id</td>
+                        <td>@cart.product.product_name</td>
+                        <td>@cart.product_quantity</td>
+                        <td>@cart.product.product_price</td>
+                        <td>
+                            <a href="@Url.Action("removeProduct", "customer", new{id=cart.cart_id})" class="btn btn-warning">Remove Product</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="d-flex justify-content-end mt-4">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title">Total Amount</h5>
+                    <p class="card-text">
+                        <strong>
+                            @String.Format("${0:N2}", Model.Sum(cart => cart.product.product_price * cart.product_quantity))
+                        </strong>
+                    </p>
+                    <a href="@Url.Action("checkout", "customer")" class="btn btn-primary w-100">Checkout</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>

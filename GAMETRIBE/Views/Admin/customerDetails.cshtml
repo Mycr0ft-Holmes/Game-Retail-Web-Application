@@ -1,0 +1,38 @@
+﻿@model Customer
+
+<div class="container-fluid px-4">
+    <h2 class="mt-4 text-center text-uppercase" style="letter-spacing: 4px; color: #547AA5;">Customer Details</h2>
+</div>
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-8">
+        <!-- Card for Customer Details -->
+        <div class="card shadow-lg">
+            <div class="card-header text-center" style="background-color: #293132; color: #50D8D7;">
+                <h4>Customer Profile</h4>
+            </div>
+            <div class="card-body">
+                <!-- Customer Image -->
+                <div class="text-center mb-4">
+                    <img src="@("~/customer_images/" + Model.customer_image)"
+                         asp-append-version="true"
+                         class="rounded-circle img-fluid"
+                         alt="Customer Image"
+                         style="width: 250px; height: 250px; object-fit: cover; border: 5px solid #547AA5;">
+                </div>
+                <!-- Customer Details -->
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>Customer ID:</strong> @Model.customer_id</li>
+                    <li class="list-group-item"><strong>Customer Name:</strong> @Model.customer_name</li>
+                    <li class="list-group-item"><strong>Customer Phone:</strong> @Model.customer_phone</li>
+                    <li class="list-group-item"><strong>Customer Email:</strong> @Model.customer_email</li>
+                    <li class="list-group-item"><strong>Customer Password:</strong> @Model.customer_password</li>
+                    <li class="list-group-item"><strong>Customer Gender:</strong> @Model.customer_gender</li>
+                    <li class="list-group-item"><strong>Customer Country:</strong> @Model.customer_country</li>
+                    <li class="list-group-item"><strong>Customer City:</strong> @Model.customer_city</li>
+                    <li class="list-group-item"><strong>Customer Address:</strong> @Model.customer_address</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>

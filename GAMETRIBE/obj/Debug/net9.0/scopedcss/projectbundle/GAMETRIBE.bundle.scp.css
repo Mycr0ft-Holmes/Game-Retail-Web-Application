@@ -1,0 +1,114 @@
+/* _content/GAMETRIBE/Views/Shared/_customerLayout.cshtml.rz.scp.css */
+/* General Styles for Customer Portal */
+body[b-h9c8ak1xoz] {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Navbar Styles */
+.navbar-dark .navbar-brand[b-h9c8ak1xoz] {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-dark .nav-link[b-h9c8ak1xoz] {
+    color: #ffffff;
+    transition: color 0.3s ease-in-out;
+}
+
+    .navbar-dark .nav-link:hover[b-h9c8ak1xoz] {
+        color: #ffd700;
+    }
+
+/* Footer Styles */
+/* Footer */
+footer[b-h9c8ak1xoz] {
+    background-color: #343a40;
+    color: #ffffff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+    footer a[b-h9c8ak1xoz] {
+        color: #ffd700;
+        text-decoration: none;
+    }
+
+        footer a:hover[b-h9c8ak1xoz] {
+            text-decoration: underline;
+        }
+
+/* Profile Icon */
+img.rounded-circle[b-h9c8ak1xoz] {
+    border: 2px solid #ffffff;
+    transition: transform 0.3s;
+}
+
+    img.rounded-circle:hover[b-h9c8ak1xoz] {
+        transform: scale(1.2);
+    }
+
+/* Main Content Padding */
+main[b-h9c8ak1xoz] {
+    padding: 2rem 0;
+}
+
+/* Buttons */
+.btn-primary[b-h9c8ak1xoz] {
+    background-color: #1b6ec2;
+    border: none;
+}
+
+    .btn-primary:hover[b-h9c8ak1xoz] {
+        background-color: #145a86;
+    }
+/* _content/GAMETRIBE/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-o9nbt0nfmf] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-o9nbt0nfmf] {
+  color: #0077cc;
+}
+
+.btn-primary[b-o9nbt0nfmf] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-o9nbt0nfmf], .nav-pills .show > .nav-link[b-o9nbt0nfmf] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-o9nbt0nfmf] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-o9nbt0nfmf] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-o9nbt0nfmf] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-o9nbt0nfmf] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-o9nbt0nfmf] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

@@ -1,0 +1,64 @@
+/* General Styles for Customer Portal */
+body[b-h9c8ak1xoz] {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Navbar Styles */
+.navbar-dark .navbar-brand[b-h9c8ak1xoz] {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-dark .nav-link[b-h9c8ak1xoz] {
+    color: #ffffff;
+    transition: color 0.3s ease-in-out;
+}
+
+    .navbar-dark .nav-link:hover[b-h9c8ak1xoz] {
+        color: #ffd700;
+    }
+
+/* Footer Styles */
+/* Footer */
+footer[b-h9c8ak1xoz] {
+    background-color: #343a40;
+    color: #ffffff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+    footer a[b-h9c8ak1xoz] {
+        color: #ffd700;
+        text-decoration: none;
+    }
+
+        footer a:hover[b-h9c8ak1xoz] {
+            text-decoration: underline;
+        }
+
+/* Profile Icon */
+img.rounded-circle[b-h9c8ak1xoz] {
+    border: 2px solid #ffffff;
+    transition: transform 0.3s;
+}
+
+    img.rounded-circle:hover[b-h9c8ak1xoz] {
+        transform: scale(1.2);
+    }
+
+/* Main Content Padding */
+main[b-h9c8ak1xoz] {
+    padding: 2rem 0;
+}
+
+/* Buttons */
+.btn-primary[b-h9c8ak1xoz] {
+    background-color: #1b6ec2;
+    border: none;
+}
+
+    .btn-primary:hover[b-h9c8ak1xoz] {
+        background-color: #145a86;
+    }

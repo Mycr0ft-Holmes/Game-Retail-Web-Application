@@ -1,0 +1,134 @@
+﻿@{
+    ViewData["Title"] = "Customer Profile";
+    Layout = "~/Views/Shared/_customerLayout.cshtml";
+}
+@model List<Customer>
+
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10 col-sm-12">
+            <div class="card shadow-sm">
+                <div class="card-header text-center bg-info text-white">
+                    <h4 class="mb-0">Customer Profile</h4>
+                </div>
+                <div class="card-body">
+                    <!-- Profile Image Form -->
+                    <form method="post" enctype="multipart/form-data" asp-action="changeProfileImage">
+                        <div class="text-center">
+                            <!-- Profile Image -->
+                            <img src="@("~/customer_images/" + Model[0].customer_image)"
+                                 asp-append-version="true"
+                                 alt="Customer Image"
+                                 class="img-fluid rounded-circle mb-3"
+                                 style="height: 200px; width: 200px;" />
+
+                            <!-- File Input -->
+                            <input type="file" name="customer_image" class="form-control mb-3" />
+                        </div>
+
+                        <!-- Hidden Inputs -->
+                        <input type="hidden" name="customer_id" value="@Model[0].customer_id" />
+                        <input type="hidden" name="customer_name" value="@Model[0].customer_name" />
+                        <input type="hidden" name="customer_phone" value="@Model[0].customer_phone" />
+                        <input type="hidden" name="customer_email" value="@Model[0].customer_email" />
+                        <input type="hidden" name="customer_password" value="@Model[0].customer_password" />
+                        <input type="hidden" name="customer_gender" value="@Model[0].customer_gender" />
+                        <input type="hidden" name="customer_country" value="@Model[0].customer_country" />
+                        <input type="hidden" name="customer_city" value="@Model[0].customer_city" />
+                        <input type="hidden" name="customer_address" value="@Model[0].customer_address" />
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-info w-100">
+                            Change Image
+                        </button>
+                    </form>
+
+                    <!-- Update Profile Form -->
+                    <form method="post" asp-action="updateCustomerProfile">
+                        <!-- Hidden Inputs -->
+                        <input type="hidden" name="customer_id" value="@Model[0].customer_id" />
+                        <input type="hidden" name="customer_image" value="@Model[0].customer_image" />
+
+                        <!-- Text Inputs -->
+                        <div class="mb-3">
+                            <input type="text" placeholder="Enter Your Name" name="customer_name"
+                                   class="form-control" value="@Model[0].customer_name" />
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" placeholder="Enter Your Phone Number" name="customer_phone"
+                                   class="form-control" value="@Model[0].customer_phone" />
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" placeholder="Enter Your Email" name="customer_email"
+                                   class="form-control" value="@Model[0].customer_email" />
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" placeholder="Enter Your Password" name="customer_password"
+                                   class="form-control" value="@Model[0].customer_password" />
+                        </div>
+
+                        <!-- Gender Selection -->
+                        <div class="mb-3">
+                            <label class="form-label">Gender</label>
+                            <div class="d-flex justify-content-evenly align-items-center">
+                                <!-- Male Option -->
+                                <div class="form-check px-3">
+                                    <input type="radio" id="genderMale" name="customer_gender" value="Male"
+                                           class="form-check-input"
+                                    @if (Model[0].customer_gender == "Male")
+                                    {
+                                        <text>checked</text>
+                                    } />
+                                    <label class="form-check-label" for="genderMale">Male</label>
+                                </div>
+
+                                <!-- Female Option -->
+                                <div class="form-check">
+                                    <input type="radio" id="genderFemale" name="customer_gender" value="Female"
+                                           class="form-check-input"
+                                    @if (Model[0].customer_gender == "Female")
+                                    {
+                                        <text>checked</text>
+                                    } />
+                                    <label class="form-check-label" for="genderFemale">Female</label>
+                                </div>
+
+                                <!-- Other Option -->
+                                <div class="form-check">
+                                    <input type="radio" id="genderOther" name="customer_gender" value="Other"
+                                           class="form-check-input"
+                                    @if (Model[0].customer_gender == "Other")
+                                    {
+                                        <text>checked</text>
+                                    } />
+                                    <label class="form-check-label" for="genderOther">Other</label>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Address Details -->
+                        <div class="mb-3">
+                            <input type="text" placeholder="Enter Your Country" name="customer_country"
+                                   class="form-control" value="@Model[0].customer_country" />
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" placeholder="Enter Your City" name="customer_city"
+                                   class="form-control" value="@Model[0].customer_city" />
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" placeholder="Enter Your Address" name="customer_address"
+                                   class="form-control" value="@Model[0].customer_address" />
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="d-flex justify-content-between">
+                            <button type="submit" class="btn btn-info">Update Profile</button>
+                            <a asp-controller="Customer" asp-action="Index" class="btn btn-secondary">Return to Home</a>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-2"></div>
+            </div>
+        </div>

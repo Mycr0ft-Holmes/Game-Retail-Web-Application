@@ -1,0 +1,46 @@
+﻿@model List<Feedback>
+
+<div class="container-fluid px-4">
+    <h2 class="mt-4 text-center text-uppercase" style="letter-spacing: 4px; color: #547AA5;">All Products</h2>
+</div>
+
+<div class="row justify-content-center mt-4">
+    <div class="col-lg-10 col-md-12">
+        <!-- Card for Table -->
+        <div class="card shadow-sm">
+            <div class="card-header text-center" style="background-color: #293132; color: #50D8D7;">
+                <h4>Product List</h4>
+            </div>
+            <div class="card-body">
+                <!-- Table Responsive for Mobile -->
+                <div class="table-responsive">
+                    <table class="table table-hover table-striped text-center mt-3">
+                        <thead class="thead-dark" style="background-color: #547AA5; color: white;">
+                            <tr>
+                                <th>User Name</th>
+                                <th>User Message</th>
+                                
+                                <th>Options</th>
+
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var feedback in Model)
+                            {
+                                <tr>
+                                    <td>@feedback.user_name</td>
+                                    <td>@feedback.user_message</td>
+
+                                    <td>
+                                        <a href="@Url.Action("deletePermissionFeedback", "Admin", new{id=feedback.feedback_id})" class="btn btn-danger">Delete</a>
+
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

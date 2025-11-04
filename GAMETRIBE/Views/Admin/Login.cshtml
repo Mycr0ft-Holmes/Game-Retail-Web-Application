@@ -1,0 +1,41 @@
+﻿@{
+	Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="~/css/loginstyle.css">
+	<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+<body>
+	<div class="wrapper">
+
+		<form method="post">
+			<h1>Login</h1>
+			<div class="input-box">
+				<input type="text" placeholder="Username" required name="adminEmail">
+			</div>
+			<div class="input-box">
+				<input type="password" placeholder="Password" required name="adminPassword">
+			</div>
+			<div class="remember-password">
+				<label><input type="checkbox"></label>
+				Remember Me.
+			</div>
+
+			<button type="submit" value="Login" class="btn">Login</button>
+			
+			
+			<div class="card-footer">
+				<div class="small"><h4 class="text-danger">@ViewBag.message	</h4></div>
+			</div>
+
+		</form>
+	</div>
+</body>
+</html>
